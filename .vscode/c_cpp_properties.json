@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/OpenGL_Flightsim/libraries/glew-2.2.0/include",
+                "${workspaceFolder}/OpenGL_Flightsim/libraries/SDL2-2.30.0/include",
+                "${workspaceFolder}/OpenGL_Flightsim/libraries/glm",
+                "${workspaceFolder}/OpenGL_Flightsim/src"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/msys64/ucrt64/bin/gcc.exe",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
